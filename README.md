@@ -1,37 +1,24 @@
+# Hi, I’m Jade Polo
+
+I bring a construction background to the web tools I design. I start by mapping how the work gets done, then guide the AI-assisted implementation and test the result against the workflow it’s meant to support.
+
+[Portfolio](https://jdpappdev.github.io/) · [LinkedIn](https://www.linkedin.com/in/jade-polo-a46833411/) · [Contact](https://jdpappdev.github.io/contact/)
+
+## Featured projects
+
+- **Tantiya** — An offline-ready construction estimator for the Philippines. The case study follows a room renovation from site measurements to a revised client quote and shows exactly where a ₱930 price increase came from. [Try the app](https://tantiya.pages.dev/) · [Watch the walkthrough](https://jdpappdev.github.io/developer-projects/tantiya/#walkthrough)
+- **Field and Follow** — Plan visits, track follow-ups, and keep a visit history on your device. [Try the web app](https://field-and-follow.vercel.app/) · [View the code](https://github.com/jdpappdev/field-and-follow)
+- **Assured Capture Demo** — Explore fictional field inspections, organize photo evidence, and export a sample report. [Try the demo](https://assured-capture-demo.vercel.app/) · [View the repository](https://github.com/jdpappdev/assured-capture-demo)
+
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile-banner-still.png">
   <img src="assets/profile-banner-motion.gif" alt="Chibi portrait of Jade Polo next to Studio Forge, Source Weave, and Video Digest.">
 </picture>
 
-# Hi, I'm Jade Polo
+## Tools I use in my own work
 
-**Web projects, frontend design, and tools for AI-assisted development**
+- **Studio Forge** helps me design and review frontend interfaces. [View the repository](https://github.com/jdpappdev/Studio-Forge)
+- **Source Weave** helps me compare sources and keep a record of what supports each finding. [View the repository](https://github.com/jdpappdev/Source-Weave)
+- **Video Digest** turns tutorials and recordings into notes with timestamps you can jump back to. [View the repository](https://github.com/jdpappdev/Video-Digest)
 
-I build practical web prototypes under Blueprint. After 10+ years in construction coordination, I still start projects the same way. I learn how people work, clarify what they need, and check how well the result fits. I use AI to help implement what I design, then review the behavior and refine it through testing.
-
-[Explore my portfolio](https://jdpappdev.github.io/developer-projects/) · [LinkedIn](https://www.linkedin.com/in/jade-polo-a46833411/) · [Get in touch](https://jdpappdev.github.io/contact/)
-
-## Developer tools I build in the open
-
-I made these three tools to support my own work, from checking a source or studying a tutorial to designing and reviewing an interface.
-
-### [Studio Forge](https://github.com/jdpappdev/Studio-Forge) · Design and build better interfaces
-
-Four reusable skills for frontend design, React UI, motion, and interface review. The optional read-only MCP server lets coding agents look up design guidance, from responsive layouts to accessible interactions. [See the workflow and setup](https://github.com/jdpappdev/Studio-Forge#quick-start).
-
-### [Source Weave](https://github.com/jdpappdev/Source-Weave) · Make research easy to verify
-
-A research skill for comparing sources and repositories, checking claims, and turning findings into a recommendation you can trace back to the evidence. [Read a worked research example](https://github.com/jdpappdev/Source-Weave/blob/main/docs/reviews/2026-11-27-agent-skill-catalog-review.md).
-
-### [Video Digest](https://github.com/jdpappdev/Video-Digest) · Turn tutorials into useful notes
-
-A toolkit for YouTube and local recordings that collects timestamped captions and optional frame samples. Its Codex skills help create study notes and apply a reviewed tutorial to a project. [See a real Flexbox digest](https://github.com/jdpappdev/Video-Digest/blob/main/examples/chrome-devtools-flexbox.md).
-
-## Selected web projects
-
-- **Assured Capture Demo** is a field inspection prototype for recording issues, organizing photo evidence, and exporting reports. The public demo uses fictional inspections. [Try the demo](https://assured-capture-demo.vercel.app/) · [View the repository](https://github.com/jdpappdev/assured-capture-demo)
-- **Plotline** is a browser-based workspace prototype for tracking projects, tasks, schedules, and team capacity. [Try the demo](https://plotline-phi.vercel.app/) · [View the repository](https://github.com/jdpappdev/Plotline)
-
-My projects use HTML, CSS, JavaScript, React, TypeScript, and GitHub. I'm continuing to build my skills in frontend architecture, debugging, and testing.
-
-**Open to junior frontend opportunities, remote project support, and collaborations.**
+I’m open to remote opportunities in project coordination and digital support, as well as collaborations on practical web tools.
