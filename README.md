@@ -7,13 +7,13 @@
 
 I bring a construction background to the web tools I design. I start by mapping how the work gets done, then guide the AI-assisted implementation and test the result against the workflow it’s meant to support.
 
-[Portfolio](https://jdpappdev.github.io/) · [LinkedIn](https://www.linkedin.com/in/jade-polo-a46833411/) · [Contact](https://jdpappdev.github.io/contact/)
+<a href="https://jdpappdev.github.io/"><img src="assets/project-links/portfolio.svg" alt="Portfolio" align="absmiddle"></a> · <a href="https://www.linkedin.com/in/jade-polo-a46833411/"><img src="assets/project-links/linkedin.svg" alt="LinkedIn" align="absmiddle"></a> · <a href="https://jdpappdev.github.io/contact/"><img src="assets/project-links/contact.svg" alt="Contact" align="absmiddle"></a>
 
 ## Featured projects
 
-- <a href="https://jdpappdev.github.io/developer-projects/tantiya/"><img src="assets/project-links/tantiya.svg" alt="Tantiya" align="absmiddle"></a> — An offline-ready construction estimator for the Philippines. The case study follows a room renovation from site measurements to a revised client quote and shows exactly where a ₱930 price increase came from. [Try the app](https://tantiya.pages.dev/) · [Watch the walkthrough](https://jdpappdev.github.io/developer-projects/tantiya/#walkthrough)
-- <a href="https://github.com/jdpappdev/field-and-follow"><img src="assets/project-links/field-and-follow.svg" alt="Field and Follow" align="absmiddle"></a> — Plan visits, track follow-ups, and keep a visit history on your device. [Try the web app](https://field-and-follow.vercel.app/)
-- <a href="https://github.com/jdpappdev/assured-capture-demo"><img src="assets/project-links/assured-capture-demo.svg" alt="Assured Capture Demo" align="absmiddle"></a> — Explore fictional field inspections, organize photo evidence, and export a sample report. [Try the demo](https://assured-capture-demo.vercel.app/)
+- <a href="https://jdpappdev.github.io/developer-projects/tantiya/"><img src="assets/project-links/tantiya.svg" alt="Tantiya" align="absmiddle"></a> — An offline-ready construction estimator for the Philippines. The case study follows a room renovation from site measurements to a revised client quote and shows exactly where a ₱930 price increase came from. <a href="https://tantiya.pages.dev/"><img src="assets/project-links/try-the-app.svg" alt="Try the app" align="absmiddle"></a> · <a href="https://jdpappdev.github.io/developer-projects/tantiya/#walkthrough"><img src="assets/project-links/watch-the-walkthrough.svg" alt="Watch the walkthrough" align="absmiddle"></a>
+- <a href="https://github.com/jdpappdev/field-and-follow"><img src="assets/project-links/field-and-follow.svg" alt="Field and Follow" align="absmiddle"></a> — Plan visits, track follow-ups, and keep a visit history on your device. <a href="https://field-and-follow.vercel.app/"><img src="assets/project-links/try-the-web-app.svg" alt="Try the web app" align="absmiddle"></a>
+- <a href="https://github.com/jdpappdev/assured-capture-demo"><img src="assets/project-links/assured-capture-demo.svg" alt="Assured Capture Demo" align="absmiddle"></a> — Explore fictional field inspections, organize photo evidence, and export a sample report. <a href="https://assured-capture-demo.vercel.app/"><img src="assets/project-links/try-the-demo.svg" alt="Try the demo" align="absmiddle"></a>
 
 ## Tools I use in my own work
 
