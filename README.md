@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile-banner-still.png">
-  <img src="assets/profile-banner-motion.gif" alt="Playful comic caricature of Jade Polo waving, working on a laptop, researching, and pointing beside Studio Forge, Source Weave, and Video Digest.">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/jdpappdev/jdpappdev/18fd745/assets/profile-banner-still.png">
+  <img src="https://raw.githubusercontent.com/jdpappdev/jdpappdev/18fd745/assets/profile-banner-motion.gif" alt="Playful comic caricature of Jade Polo waving, working on a laptop, researching, and pointing beside Studio Forge, Source Weave, and Video Digest.">
 </picture>
 
 # Hi, I’m Jade Polo
